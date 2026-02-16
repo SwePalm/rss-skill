@@ -1,0 +1,458 @@
+[
+  {
+    "feed_url": "https://news.tonybatik.com/feed.xml",
+    "stage": "fetch",
+    "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+    "attempts": 3,
+    "status_code": 0,
+    "timestamp": "2026-02-16T18:55:26.963764+00:00"
+  },
+  {
+    "feed_url": "https://www.joshwcomeau.com/rss.xml",
+    "stage": "fetch",
+    "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+    "attempts": 3,
+    "status_code": 0,
+    "timestamp": "2026-02-16T18:55:28.475243+00:00"
+  },
+  {
+    "feed_url": "https://simonwillison.net/atom/everything/",
+    "stage": "fetch",
+    "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+    "attempts": 3,
+    "status_code": 0,
+    "timestamp": "2026-02-16T18:55:29.989822+00:00"
+  },
+  {
+    "feed_url": "https://marginalia-search.com/rss/site/news.ycombinator.com",
+    "stage": "fetch",
+    "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+    "attempts": 3,
+    "status_code": 0,
+    "timestamp": "2026-02-16T18:55:31.501301+00:00"
+  },
+  {
+    "feed_url": "https://martinfowler.com/feed.atom",
+    "stage": "fetch",
+    "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+    "attempts": 3,
+    "status_code": 0,
+    "timestamp": "2026-02-16T18:55:33.013852+00:00"
+  },
+  {
+    "feed_url": "https://jvns.ca/atom.xml",
+    "stage": "fetch",
+    "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+    "attempts": 3,
+    "status_code": 0,
+    "timestamp": "2026-02-16T18:55:34.529477+00:00"
+  },
+  {
+    "feed_url": "https://feeds.feedburner.com/oreilly/radar",
+    "stage": "fetch",
+    "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+    "attempts": 3,
+    "status_code": 0,
+    "timestamp": "2026-02-16T18:55:36.042737+00:00"
+  },
+  {
+    "feed_url": "https://www.benkuhn.net/index.xml",
+    "stage": "fetch",
+    "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+    "attempts": 3,
+    "status_code": 0,
+    "timestamp": "2026-02-16T18:55:37.556574+00:00"
+  },
+  {
+    "feed_url": "https://www.charity.wtf/feed.xml",
+    "stage": "fetch",
+    "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+    "attempts": 3,
+    "status_code": 0,
+    "timestamp": "2026-02-16T18:55:39.068989+00:00"
+  },
+  {
+    "feed_url": "https://www.infoq.com/feed/",
+    "stage": "fetch",
+    "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+    "attempts": 3,
+    "status_code": 0,
+    "timestamp": "2026-02-16T18:55:40.583917+00:00"
+  },
+  {
+    "feed_url": "https://danluu.com/atom.xml",
+    "stage": "fetch",
+    "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+    "attempts": 3,
+    "status_code": 0,
+    "timestamp": "2026-02-16T18:55:42.096782+00:00"
+  },
+  {
+    "feed_url": "https://buttondown.com/hillelwayne/rss",
+    "stage": "fetch",
+    "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+    "attempts": 3,
+    "status_code": 0,
+    "timestamp": "2026-02-16T18:55:43.610318+00:00"
+  },
+  {
+    "feed_url": "https://www.swyx.io/rss.xml",
+    "stage": "fetch",
+    "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+    "attempts": 3,
+    "status_code": 0,
+    "timestamp": "2026-02-16T18:55:45.120818+00:00"
+  },
+  {
+    "feed_url": "https://www.baldurbjarnason.com/notes/index.xml",
+    "stage": "fetch",
+    "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+    "attempts": 3,
+    "status_code": 0,
+    "timestamp": "2026-02-16T18:55:46.631346+00:00"
+  },
+  {
+    "feed_url": "https://arne.me/blog/rss/",
+    "stage": "fetch",
+    "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+    "attempts": 3,
+    "status_code": 0,
+    "timestamp": "2026-02-16T18:55:48.143365+00:00"
+  },
+  {
+    "feed_url": "https://blog.pragmaticengineer.com/rss/",
+    "stage": "fetch",
+    "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+    "attempts": 3,
+    "status_code": 0,
+    "timestamp": "2026-02-16T18:55:49.661171+00:00"
+  },
+  {
+    "feed_url": "https://overreacted.io/rss.xml",
+    "stage": "fetch",
+    "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+    "attempts": 3,
+    "status_code": 0,
+    "timestamp": "2026-02-16T18:55:51.175338+00:00"
+  },
+  {
+    "feed_url": "https://josephg.com/blog/rss.xml",
+    "stage": "fetch",
+    "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+    "attempts": 3,
+    "status_code": 0,
+    "timestamp": "2026-02-16T18:55:52.686630+00:00"
+  },
+  {
+    "feed_url": "https://www.tbtech.co/feed",
+    "stage": "fetch",
+    "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+    "attempts": 3,
+    "status_code": 0,
+    "timestamp": "2026-02-16T18:55:54.194579+00:00"
+  },
+  {
+    "feed_url": "https://hnrss.org/frontpage",
+    "stage": "fetch",
+    "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+    "attempts": 3,
+    "status_code": 0,
+    "timestamp": "2026-02-16T18:55:55.705190+00:00"
+  },
+  {
+    "feed_url": "https://samwho.dev/rss.xml",
+    "stage": "fetch",
+    "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+    "attempts": 3,
+    "status_code": 0,
+    "timestamp": "2026-02-16T18:55:57.217666+00:00"
+  },
+  {
+    "feed_url": "https://mitchellh.com/feed.xml",
+    "stage": "fetch",
+    "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+    "attempts": 3,
+    "status_code": 0,
+    "timestamp": "2026-02-16T18:55:58.729538+00:00"
+  },
+  {
+    "feed_url": "https://jyn.dev/index.xml",
+    "stage": "fetch",
+    "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+    "attempts": 3,
+    "status_code": 0,
+    "timestamp": "2026-02-16T18:56:00.243607+00:00"
+  },
+  {
+    "feed_url": "https://hannesdelbeke.github.io/wiki/blog/feed.xml",
+    "stage": "fetch",
+    "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+    "attempts": 3,
+    "status_code": 0,
+    "timestamp": "2026-02-16T18:56:01.757306+00:00"
+  },
+  {
+    "feed_url": "https://jyn.dev/ok/feed.xml",
+    "stage": "fetch",
+    "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+    "attempts": 3,
+    "status_code": 0,
+    "timestamp": "2026-02-16T18:56:03.273420+00:00"
+  },
+  {
+    "feed_url": "https://jyn.dev/pino/feed.xml",
+    "stage": "fetch",
+    "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+    "attempts": 3,
+    "status_code": 0,
+    "timestamp": "2026-02-16T18:56:04.782007+00:00"
+  },
+  {
+    "feed_url": "https://randsinrepose.com/feed/",
+    "stage": "fetch",
+    "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+    "attempts": 3,
+    "status_code": 0,
+    "timestamp": "2026-02-16T18:56:06.289496+00:00"
+  },
+  {
+    "feed_url": "https://www.scattered-thoughts.net/writing/feed.xml",
+    "stage": "fetch",
+    "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+    "attempts": 3,
+    "status_code": 0,
+    "timestamp": "2026-02-16T18:56:07.801011+00:00"
+  },
+  {
+    "feed_url": "https://zed.dev/blog.rss",
+    "stage": "fetch",
+    "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+    "attempts": 3,
+    "status_code": 0,
+    "timestamp": "2026-02-16T18:56:09.315708+00:00"
+  },
+  {
+    "feed_url": "https://feeds.buzzsprout.com/461814.rss",
+    "stage": "fetch",
+    "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+    "attempts": 3,
+    "status_code": 0,
+    "timestamp": "2026-02-16T18:56:10.829004+00:00"
+  },
+  {
+    "feed_url": "https://craigmod.com/index.xml",
+    "stage": "fetch",
+    "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+    "attempts": 3,
+    "status_code": 0,
+    "timestamp": "2026-02-16T18:56:12.342858+00:00"
+  },
+  {
+    "feed_url": "https://kyouko-taiga.github.io/swift-thoughts/rss.xml",
+    "stage": "fetch",
+    "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+    "attempts": 3,
+    "status_code": 0,
+    "timestamp": "2026-02-16T18:56:13.852422+00:00"
+  },
+  {
+    "feed_url": "https://smallcultfollowing.com/babysteps/feed.xml",
+    "stage": "fetch",
+    "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+    "attempts": 3,
+    "status_code": 0,
+    "timestamp": "2026-02-16T18:56:15.364024+00:00"
+  },
+  {
+    "feed_url": "https://blog.bytebytego.com/feed",
+    "stage": "fetch",
+    "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+    "attempts": 3,
+    "status_code": 0,
+    "timestamp": "2026-02-16T18:56:16.878413+00:00"
+  },
+  {
+    "feed_url": "https://www.howweroll.com/feed.xml",
+    "stage": "fetch",
+    "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+    "attempts": 3,
+    "status_code": 0,
+    "timestamp": "2026-02-16T18:56:18.387589+00:00"
+  },
+  {
+    "feed_url": "https://buttondown.com/jaffray/rss",
+    "stage": "fetch",
+    "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+    "attempts": 3,
+    "status_code": 0,
+    "timestamp": "2026-02-16T18:56:19.896636+00:00"
+  },
+  {
+    "feed_url": "https://blog.acolyer.org/feed/",
+    "stage": "fetch",
+    "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+    "attempts": 3,
+    "status_code": 0,
+    "timestamp": "2026-02-16T18:56:21.411078+00:00"
+  },
+  {
+    "feed_url": "https://www.hillelwayne.com/post/rss/",
+    "stage": "fetch",
+    "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+    "attempts": 3,
+    "status_code": 0,
+    "timestamp": "2026-02-16T18:56:22.923364+00:00"
+  },
+  {
+    "feed_url": "https://interjectedfuture.com/rss/",
+    "stage": "fetch",
+    "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+    "attempts": 3,
+    "status_code": 0,
+    "timestamp": "2026-02-16T18:56:24.436322+00:00"
+  },
+  {
+    "feed_url": "https://unixdigest.com/rss.xml",
+    "stage": "fetch",
+    "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+    "attempts": 3,
+    "status_code": 0,
+    "timestamp": "2026-02-16T18:56:25.946110+00:00"
+  },
+  {
+    "feed_url": "https://www.hiro.report/feed.xml",
+    "stage": "fetch",
+    "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+    "attempts": 3,
+    "status_code": 0,
+    "timestamp": "2026-02-16T18:56:27.459864+00:00"
+  },
+  {
+    "feed_url": "https://antirez.com/rss",
+    "stage": "fetch",
+    "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+    "attempts": 3,
+    "status_code": 0,
+    "timestamp": "2026-02-16T18:56:28.967003+00:00"
+  },
+  {
+    "feed_url": "https://www.joelonsoftware.com/feed/",
+    "stage": "fetch",
+    "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+    "attempts": 3,
+    "status_code": 0,
+    "timestamp": "2026-02-16T18:56:30.477163+00:00"
+  },
+  {
+    "feed_url": "https://writings.stephenwolfram.com/feed/",
+    "stage": "fetch",
+    "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+    "attempts": 3,
+    "status_code": 0,
+    "timestamp": "2026-02-16T18:56:31.991700+00:00"
+  },
+  {
+    "feed_url": "https://codewithoutrules.com/rss/",
+    "stage": "fetch",
+    "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+    "attempts": 3,
+    "status_code": 0,
+    "timestamp": "2026-02-16T18:56:33.505776+00:00"
+  },
+  {
+    "feed_url": "https://apenwarr.ca/log/rss.php",
+    "stage": "fetch",
+    "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+    "attempts": 3,
+    "status_code": 0,
+    "timestamp": "2026-02-16T18:56:35.016900+00:00"
+  },
+  {
+    "feed_url": "https://www.programmablemutter.com/feed.xml",
+    "stage": "fetch",
+    "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+    "attempts": 3,
+    "status_code": 0,
+    "timestamp": "2026-02-16T18:56:36.529255+00:00"
+  },
+  {
+    "feed_url": "https://senrigan.io/blog/rss.xml",
+    "stage": "fetch",
+    "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+    "attempts": 3,
+    "status_code": 0,
+    "timestamp": "2026-02-16T18:56:38.040115+00:00"
+  },
+  {
+    "feed_url": "https://www.seangoedecke.com/rss.xml",
+    "stage": "fetch",
+    "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+    "attempts": 3,
+    "status_code": 0,
+    "timestamp": "2026-02-16T18:56:39.550902+00:00"
+  },
+  {
+    "feed_url": "https://blog.nelhage.com/atom.xml",
+    "stage": "fetch",
+    "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+    "attempts": 3,
+    "status_code": 0,
+    "timestamp": "2026-02-16T18:56:41.060667+00:00"
+  },
+  {
+    "feed_url": "https://www.seangoedecke.com/density/rss.xml",
+    "stage": "fetch",
+    "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+    "attempts": 3,
+    "status_code": 0,
+    "timestamp": "2026-02-16T18:56:42.574214+00:00"
+  },
+  {
+    "feed_url": "https://blog.vlt.sh/blog.rss",
+    "stage": "fetch",
+    "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+    "attempts": 3,
+    "status_code": 0,
+    "timestamp": "2026-02-16T18:56:44.086231+00:00"
+  },
+  {
+    "feed_url": "https://registerspill.thorstenball.com/feed",
+    "stage": "fetch",
+    "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+    "attempts": 3,
+    "status_code": 0,
+    "timestamp": "2026-02-16T18:56:45.600160+00:00"
+  },
+  {
+    "feed_url": "https://kirancodes.me/feed.xml",
+    "stage": "fetch",
+    "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+    "attempts": 3,
+    "status_code": 0,
+    "timestamp": "2026-02-16T18:56:47.111105+00:00"
+  },
+  {
+    "feed_url": "https://relentless-leader.com/rss/",
+    "stage": "fetch",
+    "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+    "attempts": 3,
+    "status_code": 0,
+    "timestamp": "2026-02-16T18:56:48.628541+00:00"
+  },
+  {
+    "feed_url": "https://drewdevault.com/blog/index.xml",
+    "stage": "fetch",
+    "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+    "attempts": 3,
+    "status_code": 0,
+    "timestamp": "2026-02-16T18:56:50.141703+00:00"
+  },
+  {
+    "feed_url": "https://gaelpoirot.cc/index.xml",
+    "stage": "fetch",
+    "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+    "attempts": 3,
+    "status_code": 0,
+    "timestamp": "2026-02-16T18:56:51.655679+00:00"
+  }
+]

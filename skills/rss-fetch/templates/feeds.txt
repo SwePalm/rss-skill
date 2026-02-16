@@ -1,0 +1,3 @@
+# Example feed list (one URL per line)
+# https://example.com/rss.xml
+# https://example.com/atom.xml

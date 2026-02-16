@@ -1,0 +1,234 @@
+[
+  {
+    "feed_url": "https://news.tonybatik.com/feed.xml",
+    "stage": "fetch",
+    "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+    "attempts": 3,
+    "status_code": 0,
+    "timestamp": "2026-02-16T19:08:51.439594+00:00"
+  },
+  {
+    "feed_url": "https://marginalia-search.com/rss/site/news.ycombinator.com",
+    "stage": "fetch",
+    "error": "HTTPError: HTTP Error 404: Not Found",
+    "attempts": 3,
+    "status_code": 404,
+    "timestamp": "2026-02-16T19:08:51.848650+00:00"
+  },
+  {
+    "feed_url": "https://feeds.feedburner.com/oreilly/radar",
+    "stage": "fetch",
+    "error": "HTTPError: HTTP Error 404: Not Found",
+    "attempts": 3,
+    "status_code": 404,
+    "timestamp": "2026-02-16T19:08:52.912169+00:00"
+  },
+  {
+    "feed_url": "https://www.charity.wtf/feed.xml",
+    "stage": "fetch",
+    "error": "HTTPError: HTTP Error 404: Not Found",
+    "attempts": 3,
+    "status_code": 404,
+    "timestamp": "2026-02-16T19:08:53.590171+00:00"
+  },
+  {
+    "feed_url": "https://danluu.com/atom.xml",
+    "stage": "fetch",
+    "error": "Feed exceeded max bytes (2097152)",
+    "attempts": 1,
+    "status_code": 0,
+    "timestamp": "2026-02-16T19:08:55.505173+00:00"
+  },
+  {
+    "feed_url": "https://www.baldurbjarnason.com/notes/index.xml",
+    "stage": "fetch",
+    "error": "HTTPError: HTTP Error 404: Not Found",
+    "attempts": 3,
+    "status_code": 404,
+    "timestamp": "2026-02-16T19:08:57.232232+00:00"
+  },
+  {
+    "feed_url": "https://arne.me/blog/rss/",
+    "stage": "fetch",
+    "error": "HTTPError: HTTP Error 404: Not Found",
+    "attempts": 3,
+    "status_code": 404,
+    "timestamp": "2026-02-16T19:08:57.331826+00:00"
+  },
+  {
+    "feed_url": "https://josephg.com/blog/rss.xml",
+    "stage": "fetch",
+    "error": "HTTPError: HTTP Error 404: Not Found",
+    "attempts": 3,
+    "status_code": 404,
+    "timestamp": "2026-02-16T19:08:58.088805+00:00"
+  },
+  {
+    "feed_url": "https://www.tbtech.co/feed",
+    "stage": "fetch",
+    "error": "TimeoutError: The read operation timed out",
+    "attempts": 3,
+    "status_code": 0,
+    "timestamp": "2026-02-16T19:09:29.683924+00:00"
+  },
+  {
+    "feed_url": "https://jyn.dev/index.xml",
+    "stage": "fetch",
+    "error": "HTTPError: HTTP Error 404: Not Found",
+    "attempts": 3,
+    "status_code": 404,
+    "timestamp": "2026-02-16T19:09:30.643191+00:00"
+  },
+  {
+    "feed_url": "https://hannesdelbeke.github.io/wiki/blog/feed.xml",
+    "stage": "fetch",
+    "error": "HTTPError: HTTP Error 404: Not Found",
+    "attempts": 3,
+    "status_code": 404,
+    "timestamp": "2026-02-16T19:09:30.670947+00:00"
+  },
+  {
+    "feed_url": "https://jyn.dev/ok/feed.xml",
+    "stage": "fetch",
+    "error": "HTTPError: HTTP Error 404: Not Found",
+    "attempts": 3,
+    "status_code": 404,
+    "timestamp": "2026-02-16T19:09:30.752721+00:00"
+  },
+  {
+    "feed_url": "https://jyn.dev/pino/feed.xml",
+    "stage": "fetch",
+    "error": "HTTPError: HTTP Error 404: Not Found",
+    "attempts": 3,
+    "status_code": 404,
+    "timestamp": "2026-02-16T19:09:30.813244+00:00"
+  },
+  {
+    "feed_url": "https://www.scattered-thoughts.net/writing/feed.xml",
+    "stage": "fetch",
+    "error": "HTTPError: HTTP Error 404: Not Found",
+    "attempts": 3,
+    "status_code": 404,
+    "timestamp": "2026-02-16T19:09:31.501068+00:00"
+  },
+  {
+    "feed_url": "https://feeds.buzzsprout.com/461814.rss",
+    "stage": "fetch",
+    "error": "HTTPError: HTTP Error 404: Not Found",
+    "attempts": 3,
+    "status_code": 404,
+    "timestamp": "2026-02-16T19:09:31.746273+00:00"
+  },
+  {
+    "feed_url": "https://kyouko-taiga.github.io/swift-thoughts/rss.xml",
+    "stage": "fetch",
+    "error": "HTTPError: HTTP Error 404: Not Found",
+    "attempts": 3,
+    "status_code": 404,
+    "timestamp": "2026-02-16T19:09:31.940083+00:00"
+  },
+  {
+    "feed_url": "https://smallcultfollowing.com/babysteps/feed.xml",
+    "stage": "fetch",
+    "error": "HTTPError: HTTP Error 404: Not Found",
+    "attempts": 3,
+    "status_code": 404,
+    "timestamp": "2026-02-16T19:09:31.970024+00:00"
+  },
+  {
+    "feed_url": "https://www.howweroll.com/feed.xml",
+    "stage": "fetch",
+    "error": "URLError: <urlopen error [Errno 61] Connection refused>",
+    "attempts": 3,
+    "status_code": 0,
+    "timestamp": "2026-02-16T19:09:36.952652+00:00"
+  },
+  {
+    "feed_url": "https://www.hillelwayne.com/post/rss/",
+    "stage": "fetch",
+    "error": "HTTPError: HTTP Error 404: Not Found",
+    "attempts": 3,
+    "status_code": 404,
+    "timestamp": "2026-02-16T19:09:38.727908+00:00"
+  },
+  {
+    "feed_url": "https://unixdigest.com/rss.xml",
+    "stage": "fetch",
+    "error": "HTTPError: HTTP Error 404: Not Found",
+    "attempts": 3,
+    "status_code": 404,
+    "timestamp": "2026-02-16T19:09:40.346546+00:00"
+  },
+  {
+    "feed_url": "https://www.hiro.report/feed.xml",
+    "stage": "fetch",
+    "error": "HTTPError: HTTP Error 404: Not Found",
+    "attempts": 3,
+    "status_code": 404,
+    "timestamp": "2026-02-16T19:09:40.391020+00:00"
+  },
+  {
+    "feed_url": "https://codewithoutrules.com/rss/",
+    "stage": "fetch",
+    "error": "HTTPError: HTTP Error 404: Not Found",
+    "attempts": 3,
+    "status_code": 404,
+    "timestamp": "2026-02-16T19:09:44.419119+00:00"
+  },
+  {
+    "feed_url": "https://senrigan.io/blog/rss.xml",
+    "stage": "fetch",
+    "error": "HTTPError: HTTP Error 404: Not Found",
+    "attempts": 3,
+    "status_code": 404,
+    "timestamp": "2026-02-16T19:09:47.237782+00:00"
+  },
+  {
+    "feed_url": "https://www.seangoedecke.com/density/rss.xml",
+    "stage": "fetch",
+    "error": "HTTPError: HTTP Error 404: Not Found",
+    "attempts": 3,
+    "status_code": 404,
+    "timestamp": "2026-02-16T19:09:47.786191+00:00"
+  },
+  {
+    "feed_url": "https://blog.vlt.sh/blog.rss",
+    "stage": "fetch",
+    "error": "HTTPError: HTTP Error 404: Not Found",
+    "attempts": 3,
+    "status_code": 404,
+    "timestamp": "2026-02-16T19:09:48.159842+00:00"
+  },
+  {
+    "feed_url": "https://kirancodes.me/feed.xml",
+    "stage": "fetch",
+    "error": "HTTPError: HTTP Error 404: Not Found",
+    "attempts": 3,
+    "status_code": 404,
+    "timestamp": "2026-02-16T19:09:48.569716+00:00"
+  },
+  {
+    "feed_url": "https://relentless-leader.com/rss/",
+    "stage": "fetch",
+    "error": "HTTPError: HTTP Error 404: Not Found",
+    "attempts": 3,
+    "status_code": 404,
+    "timestamp": "2026-02-16T19:09:48.600579+00:00"
+  },
+  {
+    "feed_url": "https://drewdevault.com/blog/index.xml",
+    "stage": "fetch",
+    "error": "Feed exceeded max bytes (2097152)",
+    "attempts": 1,
+    "status_code": 0,
+    "timestamp": "2026-02-16T19:09:48.949129+00:00"
+  },
+  {
+    "feed_url": "https://gaelpoirot.cc/index.xml",
+    "stage": "fetch",
+    "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+    "attempts": 3,
+    "status_code": 0,
+    "timestamp": "2026-02-16T19:09:50.468617+00:00"
+  }
+]
